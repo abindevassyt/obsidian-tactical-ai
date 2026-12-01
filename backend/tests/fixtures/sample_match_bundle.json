@@ -1,0 +1,78 @@
+{
+  "match_ref": "PL-2026-NBFC-ALB-014",
+  "competition": "Premier League",
+  "kickoff_utc": "2026-11-28T17:30:00Z",
+  "home_team": "Northbridge FC",
+  "away_team": "Albion Athletic",
+  "home_score": 2,
+  "away_score": 1,
+  "home_formation_planned": "4-3-3",
+  "away_formation_planned": "4-2-3-1",
+  "home_manager": "Mateo Alvarez",
+  "away_manager": "Gareth Shaw",
+  "upcoming_opponent": "Caledonia United",
+  "upcoming_opponent_weakness": "High right-back positioning leaves the right half-space exposed during counter-transitions; low-block compact centrally but concedes cutbacks from Zone 14.",
+  "club_heritage_summary": "Founded 1894; industrial docklands identity known for high-pressing youth academy graduates and community sustainability initiatives.",
+  "source_ids": [
+    "opta_feed_pl_014",
+    "understat_xg_014",
+    "capology_wages_2026",
+    "club_medical_report_w14",
+    "postmatch_presser_014"
+  ],
+  "lineups": [
+    {"player_id": "nb_1", "name": "D. Kovacic", "team_side": "home", "position": "GK", "shirt_number": 1, "starter": true, "minutes_played": 90, "avg_x_m": 11.5, "avg_y_m": 34.0, "source_id": "opta_feed_pl_014"},
+    {"player_id": "nb_2", "name": "J. Sterling-Cole", "team_side": "home", "position": "RB", "shirt_number": 2, "starter": true, "minutes_played": 90, "avg_x_m": 46.0, "avg_y_m": 56.5, "source_id": "opta_feed_pl_014"},
+    {"player_id": "nb_3", "name": "M. Saliba-Kone", "team_side": "home", "position": "RCB", "shirt_number": 4, "starter": true, "minutes_played": 90, "avg_x_m": 38.0, "avg_y_m": 42.5, "source_id": "opta_feed_pl_014"},
+    {"player_id": "nb_4", "name": "L. Lindstrom", "team_side": "home", "position": "LCB", "shirt_number": 5, "starter": true, "minutes_played": 90, "avg_x_m": 36.5, "avg_y_m": 25.5, "source_id": "opta_feed_pl_014"},
+    {"player_id": "nb_5", "name": "T. Navarro", "team_side": "home", "position": "LB", "shirt_number": 3, "starter": true, "minutes_played": 72, "sub_off_minute": 72, "avg_x_m": 49.0, "avg_y_m": 11.5, "source_id": "opta_feed_pl_014"},
+    {"player_id": "nb_6", "name": "R. Mendoza", "team_side": "home", "position": "DM", "shirt_number": 6, "starter": true, "minutes_played": 90, "avg_x_m": 51.5, "avg_y_m": 34.0, "source_id": "opta_feed_pl_014"},
+    {"player_id": "nb_7", "name": "E. Gallagher", "team_side": "home", "position": "RCM", "shirt_number": 8, "starter": true, "minutes_played": 90, "avg_x_m": 64.0, "avg_y_m": 45.0, "source_id": "opta_feed_pl_014"},
+    {"player_id": "nb_8", "name": "K. Okafor", "team_side": "home", "position": "LCM", "shirt_number": 10, "starter": true, "minutes_played": 81, "sub_off_minute": 81, "avg_x_m": 69.5, "avg_y_m": 22.0, "source_id": "opta_feed_pl_014"},
+    {"player_id": "nb_9", "name": "S. Saka-Diallo", "team_side": "home", "position": "RW", "shirt_number": 7, "starter": true, "minutes_played": 90, "avg_x_m": 78.5, "avg_y_m": 54.0, "source_id": "opta_feed_pl_014"},
+    {"player_id": "nb_10", "name": "V. Larsen", "team_side": "home", "position": "ST", "shirt_number": 9, "starter": true, "minutes_played": 90, "avg_x_m": 83.0, "avg_y_m": 34.5, "source_id": "opta_feed_pl_014"},
+    {"player_id": "nb_11", "name": "A. Ribeiro", "team_side": "home", "position": "LW", "shirt_number": 11, "starter": true, "minutes_played": 90, "avg_x_m": 76.0, "avg_y_m": 15.0, "source_id": "opta_feed_pl_014"},
+    {"player_id": "nb_12", "name": "C. Vance", "team_side": "home", "position": "LB", "shirt_number": 15, "starter": false, "minutes_played": 18, "sub_on_minute": 72, "avg_x_m": 47.0, "avg_y_m": 13.0, "source_id": "opta_feed_pl_014"},
+    {"player_id": "nb_13", "name": "H. Tanaka", "team_side": "home", "position": "AM", "shirt_number": 14, "starter": false, "minutes_played": 9, "sub_on_minute": 81, "avg_x_m": 73.0, "avg_y_m": 28.0, "source_id": "opta_feed_pl_014"},
+    {"player_id": "al_1", "name": "B. Steele", "team_side": "away", "position": "GK", "shirt_number": 1, "starter": true, "minutes_played": 90, "avg_x_m": 94.0, "avg_y_m": 34.0, "source_id": "opta_feed_pl_014"},
+    {"player_id": "al_2", "name": "P. Porro-Cruz", "team_side": "away", "position": "RB", "shirt_number": 2, "starter": true, "minutes_played": 90, "avg_x_m": 66.0, "avg_y_m": 58.0, "source_id": "opta_feed_pl_014"},
+    {"player_id": "al_3", "name": "T. Dunk", "team_side": "away", "position": "RCB", "shirt_number": 5, "starter": true, "minutes_played": 90, "avg_x_m": 71.0, "avg_y_m": 41.0, "source_id": "opta_feed_pl_014"},
+    {"player_id": "al_4", "name": "I. Zabarnyi", "team_side": "away", "position": "LCB", "shirt_number": 6, "starter": true, "minutes_played": 90, "avg_x_m": 70.5, "avg_y_m": 26.0, "source_id": "opta_feed_pl_014"},
+    {"player_id": "al_5", "name": "M. Kerkez", "team_side": "away", "position": "LB", "shirt_number": 3, "starter": true, "minutes_played": 90, "avg_x_m": 64.0, "avg_y_m": 10.5, "source_id": "opta_feed_pl_014"}
+  ],
+  "events": [
+    {"event_id": "e1", "minute": 4, "second": 18, "team_side": "home", "team_name": "Northbridge FC", "player_name": "R. Mendoza", "event_type": "Pass", "x_m": 42.0, "y_m": 33.0, "end_x_m": 63.0, "end_y_m": 21.0, "xt": 0.042, "outcome": "Complete", "is_progressive": true, "source_id": "opta_feed_pl_014"},
+    {"event_id": "e2", "minute": 4, "second": 24, "team_side": "home", "team_name": "Northbridge FC", "player_name": "K. Okafor", "event_type": "Carry", "x_m": 63.0, "y_m": 21.0, "end_x_m": 78.0, "end_y_m": 23.0, "xt": 0.068, "outcome": "Complete", "is_progressive": true, "source_id": "opta_feed_pl_014"},
+    {"event_id": "e3", "minute": 11, "second": 45, "team_side": "home", "team_name": "Northbridge FC", "player_name": "S. Saka-Diallo", "event_type": "Carry", "x_m": 72.0, "y_m": 55.0, "end_x_m": 89.0, "end_y_m": 46.0, "xt": 0.095, "outcome": "Complete", "is_progressive": true, "source_id": "opta_feed_pl_014"},
+    {"event_id": "e4", "minute": 12, "second": 3, "team_side": "home", "team_name": "Northbridge FC", "player_name": "V. Larsen", "event_type": "Shot", "x_m": 93.5, "y_m": 37.0, "xg": 0.31, "xgot": 0.44, "xt": 0.14, "outcome": "Goal", "is_progressive": false, "source_id": "understat_xg_014"},
+    {"event_id": "e5", "minute": 19, "second": 10, "team_side": "away", "team_name": "Albion Athletic", "player_name": "P. Porro-Cruz", "event_type": "Pass", "x_m": 58.0, "y_m": 56.0, "end_x_m": 81.0, "end_y_m": 42.0, "xt": 0.038, "outcome": "Complete", "is_progressive": true, "source_id": "opta_feed_pl_014"},
+    {"event_id": "e6", "minute": 24, "second": 51, "team_side": "away", "team_name": "Albion Athletic", "player_name": "M. Kerkez", "event_type": "Shot", "x_m": 88.0, "y_m": 22.0, "xg": 0.14, "xgot": 0.19, "xt": 0.05, "outcome": "Goal", "is_progressive": false, "source_id": "understat_xg_014"},
+    {"event_id": "e7", "minute": 34, "second": 12, "team_side": "home", "team_name": "Northbridge FC", "player_name": "E. Gallagher", "event_type": "Pass", "x_m": 59.0, "y_m": 44.0, "end_x_m": 79.0, "end_y_m": 53.0, "xt": 0.051, "outcome": "Complete", "is_progressive": true, "source_id": "opta_feed_pl_014"},
+    {"event_id": "e8", "minute": 38, "second": 40, "team_side": "home", "team_name": "Northbridge FC", "player_name": "K. Okafor", "event_type": "Shot", "x_m": 87.5, "y_m": 26.0, "xg": 0.18, "xgot": 0.24, "xt": 0.06, "outcome": "SavedShot", "is_progressive": false, "source_id": "understat_xg_014"},
+    {"event_id": "e9", "minute": 53, "second": 15, "team_side": "home", "team_name": "Northbridge FC", "player_name": "M. Saliba-Kone", "event_type": "Pass", "x_m": 39.0, "y_m": 43.0, "end_x_m": 66.0, "end_y_m": 46.0, "xt": 0.039, "outcome": "Complete", "is_progressive": true, "source_id": "opta_feed_pl_014"},
+    {"event_id": "e10", "minute": 61, "second": 29, "team_side": "home", "team_name": "Northbridge FC", "player_name": "A. Ribeiro", "event_type": "Carry", "x_m": 68.0, "y_m": 14.0, "end_x_m": 88.0, "end_y_m": 19.0, "xt": 0.084, "outcome": "Complete", "is_progressive": true, "source_id": "opta_feed_pl_014"},
+    {"event_id": "e11", "minute": 67, "second": 5, "team_side": "home", "team_name": "Northbridge FC", "player_name": "S. Saka-Diallo", "event_type": "Shot", "x_m": 92.0, "y_m": 41.0, "xg": 0.42, "xgot": 0.58, "xt": 0.19, "outcome": "Goal", "is_progressive": false, "source_id": "understat_xg_014"},
+    {"event_id": "e12", "minute": 74, "second": 33, "team_side": "away", "team_name": "Albion Athletic", "player_name": "T. Dunk", "event_type": "Shot", "x_m": 94.0, "y_m": 32.0, "xg": 0.22, "xgot": 0.16, "xt": 0.07, "outcome": "SavedShot", "is_progressive": false, "source_id": "understat_xg_014"},
+    {"event_id": "e13", "minute": 79, "second": 48, "team_side": "home", "team_name": "Northbridge FC", "player_name": "R. Mendoza", "event_type": "Tackle", "x_m": 54.0, "y_m": 35.0, "xt": 0.025, "outcome": "Complete", "is_progressive": false, "source_id": "opta_feed_pl_014"},
+    {"event_id": "e14", "minute": 85, "second": 11, "team_side": "home", "team_name": "Northbridge FC", "player_name": "H. Tanaka", "event_type": "Pass", "x_m": 74.0, "y_m": 28.0, "end_x_m": 91.0, "end_y_m": 34.0, "xt": 0.077, "outcome": "Complete", "is_progressive": true, "source_id": "opta_feed_pl_014"},
+    {"event_id": "e15", "minute": 86, "second": 4, "team_side": "home", "team_name": "Northbridge FC", "player_name": "V. Larsen", "event_type": "Shot", "x_m": 91.0, "y_m": 33.0, "xg": 0.27, "xgot": 0.31, "xt": 0.09, "outcome": "MissedShots", "is_progressive": false, "source_id": "understat_xg_014"}
+  ],
+  "squad_profiles": [
+    {"player_id": "nb_5", "name": "T. Navarro", "club_name": "Northbridge FC", "position": "LB", "age": 27, "market_value_eur": 24000000, "contract_expiry": "2027-06-30", "weekly_wage_eur": 85000, "injury_status": "HAMSTRING_DOUBT", "form_rating": 6.4, "disciplinary_flag": "4_YELLOW_CARDS", "social_sentiment_score": 0.52, "source_id": "club_medical_report_w14"},
+    {"player_id": "nb_6", "name": "R. Mendoza", "club_name": "Northbridge FC", "position": "DM", "age": 24, "market_value_eur": 48000000, "contract_expiry": "2029-06-30", "weekly_wage_eur": 120000, "injury_status": "FIT", "form_rating": 8.4, "disciplinary_flag": null, "social_sentiment_score": 0.89, "source_id": "capology_wages_2026"},
+    {"player_id": "nb_8", "name": "K. Okafor", "club_name": "Northbridge FC", "position": "LCM", "age": 22, "market_value_eur": 55000000, "contract_expiry": "2030-06-30", "weekly_wage_eur": 110000, "injury_status": "FIT", "form_rating": 8.1, "disciplinary_flag": null, "social_sentiment_score": 0.91, "source_id": "capology_wages_2026"},
+    {"player_id": "nb_9", "name": "S. Saka-Diallo", "club_name": "Northbridge FC", "position": "RW", "age": 23, "market_value_eur": 72000000, "contract_expiry": "2029-06-30", "weekly_wage_eur": 165000, "injury_status": "FIT", "form_rating": 8.8, "disciplinary_flag": null, "social_sentiment_score": 0.95, "source_id": "capology_wages_2026"},
+    {"player_id": "nb_10", "name": "V. Larsen", "club_name": "Northbridge FC", "position": "ST", "age": 25, "market_value_eur": 58000000, "contract_expiry": "2028-06-30", "weekly_wage_eur": 140000, "injury_status": "FIT", "form_rating": 7.9, "disciplinary_flag": "RECENT_MEDIA_CONTROVERSY", "social_sentiment_score": 0.34, "source_id": "postmatch_presser_014"}
+  ],
+  "press_quotes": [
+    {"quote_id": "pq_1", "speaker": "Mateo Alvarez", "role": "Manager", "quote": "Our 3-2-5 buildup created clean overloads in the right half-space, though our rest defense on the left side dropped too deep after minute 65.", "sentiment": "positive", "source_id": "postmatch_presser_014"},
+    {"quote_id": "pq_2", "speaker": "Northbridge Tactical Pod", "role": "Media/Fan", "quote": "Saka-Diallo's 67th-minute winner after a 3-pass pressing trap has gone viral across supporter channels; fans want him as the face of the new kit.", "sentiment": "positive", "source_id": "postmatch_presser_014"},
+    {"quote_id": "pq_3", "speaker": "Premier Beat", "role": "Media", "quote": "V. Larsen's sideline spat with a match official in week 13 still draws scrutiny despite his opening goal.", "sentiment": "negative", "source_id": "postmatch_presser_014"}
+  ],
+  "transfer_market_pool": [
+    {"player_name": "J. Hato-Vries", "current_club": "Ajax Amsterdam", "position": "LB", "age": 20, "market_value_eur": 34000000, "weekly_wage_eur": 75000, "contract_expiry": "2027-06-30", "progressive_passes_per_90": 6.8, "progressive_carries_per_90": 3.4, "ppda_contribution": 8.1, "xg_plus_xa_per_90": 0.24, "injury_history_note": "Zero soft-tissue absences in 24 months", "commercial_reach_index": 78.0, "source_id": "capology_wages_2026"},
+    {"player_name": "A. Wharton-Bell", "current_club": "Crystal Palace", "position": "DM", "age": 22, "market_value_eur": 45000000, "weekly_wage_eur": 95000, "contract_expiry": "2028-06-30", "progressive_passes_per_90": 8.4, "progressive_carries_per_90": 2.1, "ppda_contribution": 7.6, "xg_plus_xa_per_90": 0.19, "injury_history_note": "Minor groin strain (14 days) in 2025", "commercial_reach_index": 74.0, "source_id": "capology_wages_2026"},
+    {"player_name": "M. Gutierrez", "current_club": "Girona FC", "position": "LB", "age": 24, "market_value_eur": 29000000, "weekly_wage_eur": 68000, "contract_expiry": "2027-06-30", "progressive_passes_per_90": 7.1, "progressive_carries_per_90": 4.2, "ppda_contribution": 9.2, "xg_plus_xa_per_90": 0.31, "injury_history_note": "94% match availability over last 2 seasons", "commercial_reach_index": 81.0, "source_id": "capology_wages_2026"},
+    {"player_name": "N. Williams-Junior", "current_club": "Athletic Club", "position": "LW", "age": 23, "market_value_eur": 58000000, "weekly_wage_eur": 135000, "contract_expiry": "2027-06-30", "progressive_passes_per_90": 3.9, "progressive_carries_per_90": 6.7, "ppda_contribution": 9.8, "xg_plus_xa_per_90": 0.62, "injury_history_note": "Clean hamstring record", "commercial_reach_index": 92.0, "source_id": "capology_wages_2026"}
+  ]
+}
